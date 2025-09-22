@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERA Home Decor | Premium Nigerian Curtains & Rugs</title>
+  <meta name="description" content="Transform your space with ERA Home Decor's premium curtains, rugs, and accessories. Nationwide delivery across Nigeria with same-day Lagos options." />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lucide/0.462.0/umd/lucide.js.map" />
+  
+  <style>
+    /* ERA Home Decor Design System */
+    :root {
+      /* Brand Colors - Warm Golden Elegance */
+      --background: 43 96% 98%;
+      --foreground: 222 84% 4.9%;
+      --card: 0 0% 100%;
+      --card-foreground: 222 84% 4.9%;
+      --popover: 0 0% 100%;
+      --popover-foreground: 222 84% 4.9%;
+      
+      /* Golden Brand Primary */
+      --primary: 45 93% 47%;
+      --primary-foreground: 222 47.4% 11.2%;
+      --primary-glow: 48 100% 80%;
+      
+      /* Elegant Neutrals */
+      --secondary: 48 100% 96%;
+      --secondary-foreground: 222 47.4% 11.2%;
+      --muted: 210 40% 96.1%;
+      --muted-foreground: 215 20% 65%;
+      --accent: 48 100% 88%;
+      --accent-foreground: 222 47.4% 11.2%;
+      
+      /* Status Colors */
+      --destructive: 0 65% 51%;
+      --destructive-foreground: 210 40% 98%;
+      --success: 142 71% 45%;
+      --success-foreground: 210 40% 98%;
+      --warning: 38 92% 50%;
+      --warning-foreground: 222 47.4% 11.2%;
+      
+      /* UI Elements */
+      --border: 214.3 31.8% 91.4%;
+      --input: 214.3 31.8% 91.4%;
+      --ring: 45 93% 47%;
+      --radius: 0.875rem;
+      
+      /* Gradients */
+      --gradient-hero: linear-gradient(135deg, hsl(48 100% 90%), hsl(52 100% 95%));
+      --gradient-brand: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-glow)));
+      --gradient-card: linear-gradient(145deg, hsl(0 0% 100%), hsl(48 50% 98%));
+      
+      /* Shadows */
+      --shadow-elegant: 0 10px 30px -10px hsl(45 93% 47% / 0.15);
+      --shadow-card: 0 8px 24px hsl(222 84% 4.9% / 0.06);
+      --shadow-hover: 0 12px 32px hsl(45 93% 47% / 0.25);
+      
+      /* Animations */
+      --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+      --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: hsl(var(--background));
+      color: hsl(var(--foreground));
+      line-height: 1.5;
+    }
+
+    /* Header Styles */
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: hsl(var(--card));
+      border-bottom: 1px solid hsl(var(--border));
+      box-shadow: var(--shadow-card);
+    }
+
+    .header-content {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: hsl(var(--primary));
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .nav-link {
+      text-decoration: none;
+      color: hsl(var(--foreground));
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      transition: var(--transition-smooth);
+    }
+
+    .nav-link:hover {
+      background: hsl(var(--accent));
+    }
+
+    .cart-badge {
+      background: hsl(var(--primary));
+      color: hsl(var(--primary-foreground));
+      border-radius: 999px;
+      padding: 0.125rem 0.5rem;
+      font-size: 0.75rem;
+      margin-left: 0.5rem;
+    }
+
+    /* Button Styles */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.5rem 1rem;
+      border-radius: calc(var(--radius) - 2px);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: var(--transition-smooth);
+      cursor: pointer;
+      border: none;
+      text-decoration: none;
+    }
+
+    .btn-hero {
+      background: var(--gradient-brand);
+      color: hsl(var(--primary-foreground));
+      box-shadow: var(--shadow-elegant);
+    }
+
+    .btn-hero:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid hsl(var(--border));
+      background: hsl(var(--card));
+      color: hsl(var(--foreground));
+    }
+
+    .btn-outline:hover {
+      background: hsl(var(--accent));
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: hsl(var(--foreground));
+    }
+
+    .btn-ghost:hover {
+      background: hsl(var(--accent));
+    }
+
+    .btn-destructive {
+      background: hsl(var(--destructive));
+      color: hsl(var(--destructive-foreground));
+    }
+
+    .btn-lg {
+      padding: 0.75rem 2rem;
+      font-size: 1rem;
+    }
+
+    .btn-icon {
+      width: 2rem;
+      height: 2rem;
+      padding: 0;
+    }
+
+    /* Card Styles */
+    .card {
+      background: hsl(var(--card));
+      border: 1px solid hsl(var(--border));
+      border-radius: var(--radius);
+      box-shadow: var(--shadow-card);
+    }
+
+    .card-header {
+      padding: 1.5rem;
+      border-bottom: 1px solid hsl(var(--border));
+    }
+
+    .card-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: hsl(var(--card-foreground));
+    }
+
+    .card-content {
+      padding: 1.5rem;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .grid {
+      display: grid;
+      gap: 1.5rem;
+    }
+
+    .grid-2 {
+      grid-template-columns: 2fr 1fr;
+    }
+
+    .grid-3 {
+      grid-template-columns: repeat(3, 1fr);
+    }
+
+    /* Cart Styles */
+    .cart-page {
+      padding: 2rem 0;
+      min-height: calc(100vh - 4rem);
+    }
+
+    .cart-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 2rem;
+      color: hsl(var(--foreground));
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      padding: 1.5rem;
+    }
+
+    .cart-item-image {
+      width: 8rem;
+      height: 8rem;
+      object-fit: cover;
+      border-radius: 0.5rem;
+      flex-shrink: 0;
+    }
+
+    .cart-item-details {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .cart-item-name {
+      font-size: 1.125rem;
+      font-weight: 600;
+      color: hsl(var(--foreground));
+      margin-bottom: 0.25rem;
+    }
+
+    .cart-item-category {
+      color: hsl(var(--muted-foreground));
+      font-size: 0.875rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .cart-item-price {
+      color: hsl(var(--primary));
+      font-weight: 700;
+      font-size: 1.125rem;
+    }
+
+    .quantity-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-top: 1rem;
+    }
+
+    .quantity-input {
+      display: flex;
+      align-items: center;
+      border: 1px solid hsl(var(--border));
+      border-radius: 0.5rem;
+    }
+
+    .quantity-btn {
+      width: 2rem;
+      height: 2rem;
+      border: none;
+      background: transparent;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .quantity-value {
+      padding: 0.25rem 0.75rem;
+      font-weight: 500;
+      min-width: 3rem;
+      text-align: center;
+    }
+
+    .cart-item-subtotal {
+      font-weight: 600;
+      margin-top: 1rem;
+      text-align: right;
+    }
+
+    .stock-warning {
+      color: hsl(var(--warning));
+      font-size: 0.875rem;
+      margin-top: 0.5rem;
+    }
+
+    .empty-cart {
+      text-align: center;
+      padding: 4rem 2rem;
+    }
+
+    .empty-cart-icon {
+      width: 6rem;
+      height: 6rem;
+      background: hsl(var(--muted));
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 1.5rem;
+    }
+
+    .empty-cart-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: hsl(var(--foreground));
+    }
+
+    .empty-cart-description {
+      color: hsl(var(--muted-foreground));
+      margin-bottom: 2rem;
+      max-width: 28rem;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .order-summary {
+      position: sticky;
+      top: 6rem;
+    }
+
+    .summary-item {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 0.5rem;
+      font-size: 0.875rem;
+    }
+
+    .summary-item-name {
+      color: hsl(var(--muted-foreground));
+    }
+
+    .summary-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.125rem;
+      font-weight: 600;
+      padding-top: 1rem;
+      border-top: 1px solid hsl(var(--border));
+      margin-top: 1rem;
+    }
+
+    .summary-total-amount {
+      color: hsl(var(--primary));
+    }
+
+    .checkout-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+      margin-top: 1.5rem;
+    }
+
+    .delivery-info {
+      font-size: 0.75rem;
+      color: hsl(var(--muted-foreground));
+      margin-top: 1rem;
+    }
+
+    .delivery-info p {
+      margin-bottom: 0.25rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      
+      .order-summary {
+        position: static;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links {
+        gap: 1rem;
+      }
+      
+      .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      
+      .cart-item-image {
+        width: 100%;
+        height: 12rem;
+      }
+      
+      .quantity-controls {
+        justify-content: space-between;
+        width: 100%;
+      }
+    }
+
+    /* Toast Notifications */
+    .toast {
+      position: fixed;
+      bottom: 1rem;
+      right: 1rem;
+      background: hsl(var(--card));
+      border: 1px solid hsl(var(--border));
+      border-radius: var(--radius);
+      padding: 1rem;
+      box-shadow: var(--shadow-card);
+      z-index: 100;
+      max-width: 20rem;
+    }
+
+    .toast.success {
+      border-color: hsl(var(--success));
+      background: hsl(var(--success) / 0.1);
+    }
+
+    .toast.error {
+      border-color: hsl(var(--destructive));
+      background: hsl(var(--destructive) / 0.1);
+    }
+
+    .toast.warning {
+      border-color: hsl(var(--warning));
+      background: hsl(var(--warning) / 0.1);
+    }
+
+    /* Animations */
+    @keyframes fade-in {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .animate-fade-in {
+      animation: fade-in 0.8s ease-out;
+    }
+
+    /* Hide elements by default */
+    .hidden {
+      display: none !important;
+    }
+
+    /* Form Styles */
+    .form-group {
+      margin-bottom: 1rem;
+    }
+
+    .form-label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: hsl(var(--foreground));
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid hsl(var(--border));
+      border-radius: calc(var(--radius) - 2px);
+      background: hsl(var(--card));
+      color: hsl(var(--foreground));
+    }
+
+    .form-input:focus {
+      border-color: hsl(var(--ring));
+      outline: none;
+    }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .product-card {
+      background: hsl(var(--card));
+      border: 1px solid hsl(var(--border));
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: var(--transition-smooth);
+    }
+
+    .product-card:hover {
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-4px);
+    }
+
+    .product-image {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .product-info {
+      padding: 1rem;
+    }
+
+    .product-name {
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: hsl(var(--foreground));
+    }
+
+    .product-category {
+      color: hsl(var(--muted-foreground));
+      font-size: 0.875rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .product-price {
+      color: hsl(var(--primary));
+      font-weight: 700;
+      font-size: 1.125rem;
+      margin-bottom: 1rem;
+    }
+
+    .product-actions {
+      display: flex;
+      gap: 0.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: var(--gradient-hero);
+      padding: 4rem 0;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-size: 3rem;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: hsl(var(--foreground));
+    }
+
+    .hero-description {
+      font-size: 1.25rem;
+      color: hsl(var(--muted-foreground));
+      margin-bottom: 2rem;
+      max-width: 600px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    @media (max-width: 768px) {
+      .hero-title {
+        font-size: 2rem;
+      }
+      
+      .hero-description {
+        font-size: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <a href="#" class="logo" onclick="navigate('home')">ERA Home Decor</a>
+      <nav class="nav-links">
+        <a href="#" class="nav-link" onclick="navigate('home')">Home</a>
+        <a href="#" class="nav-link" onclick="navigate('catalog')">Catalog</a>
+        <a href="#" class="nav-link" onclick="navigate('cart')">
+          Cart <span class="cart-badge" id="cartBadge">0</span>
+        </a>
+        <div id="authLinks">
+          <a href="#" class="nav-link" onclick="navigate('login')">Login</a>
+          <a href="#" class="nav-link" onclick="navigate('signup')">Sign Up</a>
+        </div>
+        <div id="userLinks" class="hidden">
+          <a href="#" class="nav-link" onclick="navigate('account')">Account</a>
+          <a href="#" class="nav-link" onclick="logout()">Logout</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main id="app">
+    <!-- Content will be dynamically inserted here -->
+  </main>
+
+  <script>
+    // Global State Management
+    const state = {
+      currentUser: JSON.parse(localStorage.getItem('currentUser')) || null,
+      cart: JSON.parse(localStorage.getItem('cart')) || [],
+      products: JSON.parse(localStorage.getItem('products')) || [
+        {
+          id: '1',
+          name: 'Royal Velvet Curtains (Pair)',
+          category: 'Curtains',
+          price: 85000,
+          stock: 8,
+          image: 'https://images.unsplash.com/photo-1616046229478-9901c5536a45?q=80&w=1200&auto=format&fit=crop'
+        },
+        {
+          id: '2',
+          name: 'Sheer Daylight Curtains',
+          category: 'Curtains',
+          price: 45000,
+          stock: 15,
+          image: 'https://images.unsplash.com/photo-1600585154526-990dced4db0d?q=80&w=1200&auto=format&fit=crop'
+        },
+        {
+          id: '3',
+          name: 'Premium Curtain Rod (2m)',
+          category: 'Curtain Accessories',
+          price: 18000,
+          stock: 30,
+          image: 'https://images.unsplash.com/photo-1522770179533-24471fcdba45?q=80&w=1200&auto=format&fit=crop'
+        },
+        {
+          id: '4',
+          name: 'Center Rug – Ankara Pattern (Large)',
+          category: 'Center Rugs',
+          price: 125000,
+          stock: 5,
+          image: 'https://images.unsplash.com/photo-1616594039964-ae9021df3e66?q=80&w=1200&auto=format&fit=crop'
+        },
+        {
+          id: '5',
+          name: 'Foot Mat – Welcome Coir',
+          category: 'Foot Mats',
+          price: 15000,
+          stock: 18,
+          image: 'https://images.unsplash.com/photo-1611915387288-1e676961c0b6?q=80&w=1200&auto=format&fit=crop'
+        },
+        {
+          id: '6',
+          name: 'Dining Beads Set – 6 pcs',
+          category: 'Dining Beads',
+          price: 22000,
+          stock: 12,
+          image: 'https://images.unsplash.com/photo-1505577058444-a3dab90d4253?q=80&w=1200&auto=format&fit=crop'
+        }
+      ],
+      currentPage: 'home'
+    };
+
+    // Utility Functions
+    function formatNaira(amount) {
+      return new Intl.NumberFormat('en-NG', {
+        style: 'currency',
+        currency: 'NGN',
+        maximumFractionDigits: 0
+      }).format(amount);
+    }
+
+    function saveToStorage() {
+      localStorage.setItem('currentUser', JSON.stringify(state.currentUser));
+      localStorage.setItem('cart', JSON.stringify(state.cart));
+      localStorage.setItem('products', JSON.stringify(state.products));
+    }
+
+    function showToast(message, type = 'success') {
+      const toast = document.createElement('div');
+      toast.className = `toast ${type}`;
+      toast.innerHTML = `
+        <div style="font-weight: 600; margin-bottom: 0.25rem;">${type === 'success' ? 'Success' : type === 'error' ? 'Error' : 'Warning'}</div>
+        <div>${message}</div>
+      `;
+      document.body.appendChild(toast);
+      
+      setTimeout(() => {
+        toast.remove();
+      }, 3000);
+    }
+
+    function updateCartBadge() {
+      const badge = document.getElementById('cartBadge');
+      const count = state.cart.reduce((sum, item) => sum + item.quantity, 0);
+      badge.textContent = count;
+    }
+
+    function updateAuthUI() {
+      const authLinks = document.getElementById('authLinks');
+      const userLinks = document.getElementById('userLinks');
+      
+      if (state.currentUser) {
+        authLinks.classList.add('hidden');
+        userLinks.classList.remove('hidden');
+      } else {
+        authLinks.classList.remove('hidden');
+        userLinks.classList.add('hidden');
+      }
+    }
+
+    // Navigation
+    function navigate(page) {
+      state.currentPage = page;
+      
+      switch (page) {
+        case 'home':
+          renderHomePage();
+          break;
+        case 'catalog':
+          renderCatalogPage();
+          break;
+        case 'cart':
+          renderCartPage();
+          break;
+        case 'login':
+          renderLoginPage();
+          break;
+        case 'signup':
+          renderSignupPage();
+          break;
+        case 'account':
+          renderAccountPage();
+          break;
+        default:
+          renderHomePage();
+      }
+    }
+
+    // Page Renderers
+    function renderHomePage() {
+      const app = document.getElementById('app');
+      app.innerHTML = `
+        <section class="hero">
+          <div class="container">
+            <h1 class="hero-title">ERA Home Decor</h1>
+            <p class="hero-description">Transform your space with premium curtains, rugs, and accessories. Nationwide delivery across Nigeria.</p>
+            <button class="btn btn-hero btn-lg" onclick="navigate('catalog')">Shop Now</button>
+          </div>
+        </section>
+        
+        <section style="padding: 4rem 0;">
+          <div class="container">
+            <h2 style="font-size: 2rem; font-weight: 700; margin-bottom: 2rem; text-align: center;">Featured Products</h2>
+            <div class="products-grid" id="featuredProducts"></div>
+          </div>
+        </section>
+      `;
+      
+      renderProducts('featuredProducts', state.products.slice(0, 6));
+    }
+
+    function renderCatalogPage() {
+      const app = document.getElementById('app');
+      app.innerHTML = `
+        <section style="padding: 2rem 0;">
+          <div class="container">
+            <h1 class="cart-title">Our Catalog</h1>
+            <div class="products-grid" id="catalogProducts"></div>
+          </div>
+        </section>
+      `;
+      
+      renderProducts('catalogProducts', state.products);
+    }
+
+    function renderCartPage() {
+      const app = document.getElementById('app');
+      
+      if (state.cart.length === 0) {
+        app.innerHTML = `
+          <div class="cart-page">
+            <div class="container">
+              <div class="empty-cart">
+                <div class="empty-cart-icon">
+                  <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                </div>
+                <h1 class="empty-cart-title">Your cart is empty</h1>
+                <p class="empty-cart-description">Looks like you haven't added any items to your cart yet. Browse our collection and find something you love!</p>
+                <button class="btn btn-hero btn-lg" onclick="navigate('catalog')">Start Shopping</button>
+              </div>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const cartItems = state.cart.map(cartItem => {
+        const product = state.products.find(p => p.id === cartItem.id);
+        return { ...cartItem, product };
+      }).filter(item => item.product);
+
+      const subtotal = cartItems.reduce((sum, item) => sum + (item.product.price * item.quantity), 0);
+
+      app.innerHTML = `
+        <div class="cart-page">
+          <div class="container">
+            <h1 class="cart-title">Your Cart</h1>
+            
+            <div class="grid grid-2">
+              <div>
+                <div id="cartItems"></div>
+              </div>
+              
+              <div>
+                <div class="card order-summary">
+                  <div class="card-header">
+                    <h3 class="card-title">Order Summary</h3>
+                  </div>
+                  <div class="card-content">
+                    <div id="orderSummary"></div>
+                    
+                    <div class="summary-total">
+                      <span>Total</span>
+                      <span class="summary-total-amount">${formatNaira(subtotal)}</span>
+                    </div>
+                    
+                    <div class="checkout-actions">
+                      <button class="btn btn-hero btn-lg" onclick="proceedToCheckout()">Proceed to Checkout</button>
+                      <button class="btn btn-outline" onclick="navigate('catalog')">Continue Shopping</button>
+                    </div>
+                    
+                    <div class="delivery-info">
+                      <p>• Free delivery on orders above ₦50,000</p>
+                      <p>• Same-day delivery available in Lagos</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+
+      renderCartItems(cartItems);
+      renderOrderSummary(cartItems);
+    }
+
+    function renderLoginPage() {
+      const app = document.getElementById('app');
+      app.innerHTML = `
+        <div style="padding: 4rem 0;">
+          <div class="container" style="max-width: 400px;">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Login</h2>
+              </div>
+              <div class="card-content">
+                <form onsubmit="handleLogin(event)">
+                  <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" name="email" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-input" name="password" required />
+                  </div>
+                  <button type="submit" class="btn btn-hero" style="width: 100%;">Login</button>
+                </form>
+                <p style="text-align: center; margin-top: 1rem; color: hsl(var(--muted-foreground));">
+                  Don't have an account? <a href="#" onclick="navigate('signup')" style="color: hsl(var(--primary));">Sign up</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderSignupPage() {
+      const app = document.getElementById('app');
+      app.innerHTML = `
+        <div style="padding: 4rem 0;">
+          <div class="container" style="max-width: 400px;">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Create Account</h2>
+              </div>
+              <div class="card-content">
+                <form onsubmit="handleSignup(event)">
+                  <div class="form-group">
+                    <label class="form-label">Full Name</label>
+                    <input type="text" class="form-input" name="name" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" name="email" required />
+                  </div>
+                  <div class="form-group">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-input" name="password" required minlength="6" />
+                  </div>
+                  <button type="submit" class="btn btn-hero" style="width: 100%;">Create Account</button>
+                </form>
+                <p style="text-align: center; margin-top: 1rem; color: hsl(var(--muted-foreground));">
+                  Already have an account? <a href="#" onclick="navigate('login')" style="color: hsl(var(--primary));">Login</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderAccountPage() {
+      if (!state.currentUser) {
+        navigate('login');
+        return;
+      }
+
+      const app = document.getElementById('app');
+      app.innerHTML = `
+        <div style="padding: 4rem 0;">
+          <div class="container">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Welcome, ${state.currentUser.name}</h2>
+              </div>
+              <div class="card-content">
+                <p style="color: hsl(var(--muted-foreground)); margin-bottom: 2rem;">Manage your account and view your orders.</p>
+                <div style="display: flex; gap: 1rem;">
+                  <button class="btn btn-hero" onclick="navigate('catalog')">Continue Shopping</button>
+                  <button class="btn btn-outline" onclick="navigate('cart')">View Cart</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // Component Renderers
+    function renderProducts(containerId, products) {
+      const container = document.getElementById(containerId);
+      container.innerHTML = products.map(product => `
+        <div class="product-card animate-fade-in">
+          <img src="${product.image}" alt="${product.name}" class="product-image" />
+          <div class="product-info">
+            <h3 class="product-name">${product.name}</h3>
+            <p class="product-category">${product.category}</p>
+            <p class="product-price">${formatNaira(product.price)}</p>
+            <div class="product-actions">
+              <button class="btn btn-hero" onclick="addToCart('${product.id}')" ${product.stock === 0 ? 'disabled' : ''}>
+                ${product.stock === 0 ? 'Out of Stock' : 'Add to Cart'}
+              </button>
+            </div>
+            ${product.stock < 5 && product.stock > 0 ? `<div style="color: hsl(var(--warning)); font-size: 0.875rem; margin-top: 0.5rem;">Only ${product.stock} left</div>` : ''}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderCartItems(cartItems) {
+      const container = document.getElementById('cartItems');
+      container.innerHTML = cartItems.map(item => `
+        <div class="card" style="margin-bottom: 1rem;">
+          <div class="cart-item">
+            <img src="${item.product.image}" alt="${item.product.name}" class="cart-item-image" />
+            <div class="cart-item-details">
+              <h3 class="cart-item-name">${item.product.name}</h3>
+              <p class="cart-item-category">${item.product.category}</p>
+              <p class="cart-item-price">${formatNaira(item.product.price)}</p>
+              
+              <div class="quantity-controls">
+                <div class="quantity-input">
+                  <button class="quantity-btn" onclick="updateCartQuantity('${item.id}', ${item.quantity - 1})">-</button>
+                  <span class="quantity-value">${item.quantity}</span>
+                  <button class="quantity-btn" onclick="updateCartQuantity('${item.id}', ${item.quantity + 1})">+</button>
+                </div>
+                <button class="btn btn-ghost btn-icon" onclick="removeFromCart('${item.id}')">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="3,6 5,6 21,6"></polyline>
+                    <path d="m19,6v14a2,2 0 0,1 -2,2H7a2,2 0 0,1 -2,-2V6m3,0V4a2,2 0 0,1 2,-2h4a2,2 0 0,1 2,2v2"></path>
+                  </svg>
+                </button>
+              </div>
+              
+              <div class="cart-item-subtotal">
+                Subtotal: ${formatNaira(item.product.price * item.quantity)}
+              </div>
+              
+              ${item.product.stock < 5 && item.product.stock > 0 ? `<div class="stock-warning">Only ${item.product.stock} left in stock</div>` : ''}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderOrderSummary(cartItems) {
+      const container = document.getElementById('orderSummary');
+      container.innerHTML = cartItems.map(item => `
+        <div class="summary-item">
+          <span class="summary-item-name">${item.product.name} × ${item.quantity}</span>
+          <span>${formatNaira(item.product.price * item.quantity)}</span>
+        </div>
+      `).join('');
+    }
+
+    // Cart Functions
+    function addToCart(productId) {
+      const product = state.products.find(p => p.id === productId);
+      if (!product) {
+        showToast('Product not found', 'error');
+        return;
+      }
+
+      if (product.stock === 0) {
+        showToast('Product is out of stock', 'warning');
+        return;
+      }
+
+      const existingItem = state.cart.find(item => item.id === productId);
+      
+      if (existingItem) {
+        if (existingItem.quantity >= product.stock) {
+          showToast('Not enough stock available', 'warning');
+          return;
+        }
+        existingItem.quantity += 1;
+      } else {
+        state.cart.push({ id: productId, quantity: 1 });
+      }
+
+      saveToStorage();
+      updateCartBadge();
+      showToast(`${product.name} added to cart`);
+    }
+
+    function updateCartQuantity(productId, newQuantity) {
+      if (newQuantity <= 0) {
+        removeFromCart(productId);
+        return;
+      }
+
+      const product = state.products.find(p => p.id === productId);
+      if (newQuantity > product.stock) {
+        showToast('Not enough stock available', 'warning');
+        return;
+      }
+
+      const cartItem = state.cart.find(item => item.id === productId);
+      if (cartItem) {
+        cartItem.quantity = newQuantity;
+        saveToStorage();
+        updateCartBadge();
+        renderCartPage(); // Re-render cart to update totals
+      }
+    }
+
+    function removeFromCart(productId) {
+      const product = state.products.find(p => p.id === productId);
+      state.cart = state.cart.filter(item => item.id !== productId);
+      saveToStorage();
+      updateCartBadge();
+      showToast(`${product?.name || 'Item'} removed from cart`, 'warning');
+      renderCartPage(); // Re-render cart
+    }
+
+    function proceedToCheckout() {
+      if (!state.currentUser) {
+        showToast('Please login to proceed to checkout', 'warning');
+        navigate('login');
+        return;
+      }
+
+      showToast('Checkout functionality coming soon!', 'warning');
+    }
+
+    // Auth Functions
+    function handleLogin(event) {
+      event.preventDefault();
+      const formData = new FormData(event.target);
+      const email = formData.get('email');
+      const password = formData.get('password');
+
+      // Simple demo authentication
+      if (email === 'demo@eradecor.ng' && password === 'demo123') {
+        state.currentUser = { email, name: 'Demo User' };
+        saveToStorage();
+        updateAuthUI();
+        showToast('Welcome back!');
+        navigate('account');
+      } else {
+        showToast('Invalid credentials. Try demo@eradecor.ng / demo123', 'error');
+      }
+    }
+
+    function handleSignup(event) {
+      event.preventDefault();
+      const formData = new FormData(event.target);
+      const name = formData.get('name');
+      const email = formData.get('email');
+      const password = formData.get('password');
+
+      state.currentUser = { email, name };
+      saveToStorage();
+      updateAuthUI();
+      showToast('Account created successfully!');
+      navigate('account');
+    }
+
+    function logout() {
+      state.currentUser = null;
+      saveToStorage();
+      updateAuthUI();
+      showToast('Logged out successfully');
+      navigate('home');
+    }
+
+    // Initialize App
+    function initApp() {
+      updateCartBadge();
+      updateAuthUI();
+      navigate('cart'); // Start on cart page as requested
+    }
+
+    // Start the app when DOM is loaded
+    document.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
